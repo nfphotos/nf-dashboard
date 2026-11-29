@@ -1,40 +1,20 @@
 {
   "daily": {
-    "date": "2026-11-28",
-    "readiness": 80,
+    "date": "2026-11-29",
+    "readiness": 35,
     "readinessSource": "bodyBattery",
-    "bodyBatteryHigh": 80,
+    "bodyBatteryHigh": 35,
     "bodyBatteryLow": 5,
-    "sleepHours": 6.5,
-    "steps": 6203,
+    "sleepHours": 6.2,
+    "steps": 6333,
     "hrv": null,
-    "restingHR": 66,
-    "stress": 61,
+    "restingHR": 64,
+    "stress": 50,
     "vo2max": null,
     "trainingLoad": null
   },
   "activities": [],
   "history": [
-    {
-      "date": "2026-08-31",
-      "steps": 9563,
-      "stepGoal": 9000,
-      "restingHR": 46,
-      "sleepHours": 7.0,
-      "bedMin": 1432,
-      "wakeMin": 490,
-      "bodyBatteryPeak": 82,
-      "stressAvg": 17,
-      "stressMax": 94,
-      "restMin": 408,
-      "lowMin": 5,
-      "medMin": 18,
-      "highMin": 30,
-      "stressQualifier": "UNKNOWN",
-      "intensityModerate": 3,
-      "intensityVigorous": 1,
-      "intensityGoal": 150
-    },
     {
       "date": "2026-09-01",
       "steps": 5602,
@@ -1797,7 +1777,7 @@
     },
     {
       "date": "2026-11-28",
-      "steps": 6203,
+      "steps": 8977,
       "stepGoal": 9000,
       "restingHR": 66,
       "sleepHours": 6.5,
@@ -1813,6 +1793,26 @@
       "stressQualifier": "UNKNOWN",
       "intensityModerate": 19,
       "intensityVigorous": 1,
+      "intensityGoal": 150
+    },
+    {
+      "date": "2026-11-29",
+      "steps": 6333,
+      "stepGoal": 9000,
+      "restingHR": 64,
+      "sleepHours": 6.2,
+      "bedMin": 58,
+      "wakeMin": 488,
+      "bodyBatteryPeak": 35,
+      "stressAvg": 50,
+      "stressMax": 95,
+      "restMin": 191,
+      "lowMin": 114,
+      "medMin": 151,
+      "highMin": 167,
+      "stressQualifier": "UNKNOWN",
+      "intensityModerate": 0,
+      "intensityVigorous": 0,
       "intensityGoal": 150
     }
   ]
